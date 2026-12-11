@@ -192,6 +192,317 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Drone_sym:MCF8316A1VRGFR"
 			(pin_names
 				(offset 0.254)
@@ -1352,12 +1663,6 @@
 		(uuid "09fda727-8e33-4b40-8d11-4157fc4b1a54")
 	)
 	(junction
-		(at 317.5 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0a778e74-e6cf-42c9-8ed9-b62163d11f64")
-	)
-	(junction
 		(at 375.92 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1376,6 +1681,18 @@
 		(uuid "16636039-794e-4f6e-88e4-36116bf4a081")
 	)
 	(junction
+		(at 60.96 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ebce4a2-d03c-4011-9bae-c725ac555efd")
+	)
+	(junction
+		(at 59.69 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ff16e75-f107-43de-9a82-9deb6c24d608")
+	)
+	(junction
 		(at 118.11 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1388,16 +1705,22 @@
 		(uuid "305d4871-0dde-4c2a-8948-df01f4f43e3a")
 	)
 	(junction
+		(at 184.15 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3bbadc08-ca68-487b-aa51-d43c50d68f00")
+	)
+	(junction
 		(at 242.57 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3be09268-c2c3-4fe6-a0ab-9952049ed11c")
 	)
 	(junction
-		(at 317.5 35.56)
+		(at 297.18 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "46452443-6e56-4ac1-9bf0-c54569f73226")
+		(uuid "4b6b626a-c729-4455-9372-e456efa0d0b8")
 	)
 	(junction
 		(at 118.11 129.54)
@@ -1412,10 +1735,22 @@
 		(uuid "4c9245c6-ae40-4f0f-8d1c-6eec3455f98b")
 	)
 	(junction
+		(at 317.5 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54007b06-3784-4f99-a0ef-72577ad15903")
+	)
+	(junction
 		(at 250.19 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "566c970b-696e-4a73-b21f-30ee6db1c8b3")
+	)
+	(junction
+		(at 318.77 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5df3a124-208f-4706-b616-fa36b87be975")
 	)
 	(junction
 		(at 118.11 121.92)
@@ -1466,6 +1801,18 @@
 		(uuid "8bbfa32d-c73b-4ea2-b55e-3fdd39cf4c16")
 	)
 	(junction
+		(at 52.07 166.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94546729-7ea2-4e4f-aaa1-e48d01e3ee4f")
+	)
+	(junction
+		(at 59.69 166.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "96ad8aa8-8d80-4cb0-8f34-cc0878b0c760")
+	)
+	(junction
 		(at 375.92 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1478,16 +1825,22 @@
 		(uuid "a40f03b2-575d-48fd-954d-3fc439754c26")
 	)
 	(junction
-		(at 59.69 166.37)
+		(at 39.37 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "abbd831e-4134-4a39-b66f-9c305e4ef9a3")
+		(uuid "a7ce3a76-d68a-4bbe-928b-89c6468eee93")
 	)
 	(junction
 		(at 375.92 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "afa90262-d2e2-4f7a-aa68-cd33db2a3a92")
+	)
+	(junction
+		(at 60.96 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b10b765d-23bc-44ad-85af-48d6d8bd84ee")
 	)
 	(junction
 		(at 242.57 69.85)
@@ -1502,6 +1855,12 @@
 		(uuid "b4a525d9-97c6-44f3-8ee8-f3ec81a639ed")
 	)
 	(junction
+		(at 39.37 166.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b4c354bd-7b78-4335-bdf6-91416eaa5c2a")
+	)
+	(junction
 		(at 378.46 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1511,13 +1870,7 @@
 		(at 184.15 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "baf9b3e8-a5bd-410b-b25a-501912470ecd")
-	)
-	(junction
-		(at 59.69 35.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb2b8ee8-a0f0-47ee-ab77-df2f1ca867b7")
+		(uuid "ba977886-d9ca-4b22-8c58-6702394c3d61")
 	)
 	(junction
 		(at 121.92 71.12)
@@ -1526,10 +1879,16 @@
 		(uuid "bf9491b9-5eae-4ace-a4c0-24954e06f753")
 	)
 	(junction
-		(at 184.15 39.37)
+		(at 59.69 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ca9527d0-476e-427b-8596-7734f54b776d")
+		(uuid "c3d4635d-f054-47a7-b651-13a3f7fb189e")
+	)
+	(junction
+		(at 166.37 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4430c74-2682-40a1-b1bd-af6d7147fde2")
 	)
 	(junction
 		(at 124.46 81.28)
@@ -1544,6 +1903,12 @@
 		(uuid "e047edbe-97fd-4e3a-8ef8-c497e7eabbcc")
 	)
 	(junction
+		(at 317.5 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e20128a9-7fa5-4278-98aa-f800693dcc08")
+	)
+	(junction
 		(at 59.69 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1554,6 +1919,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e505c10c-5687-4f19-9a3e-0994d9509f19")
+	)
+	(junction
+		(at 309.88 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e787f4ba-7865-4503-bf7c-4cae37092e03")
+	)
+	(junction
+		(at 176.53 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee7d5ab0-9246-443e-89d8-a50eb1b5a677")
 	)
 	(junction
 		(at 242.57 133.35)
@@ -1568,10 +1945,22 @@
 		(uuid "f1c8e5c0-e199-4be1-a25c-0a6f8f8b0fe4")
 	)
 	(junction
+		(at 185.42 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f544d847-ba6d-4f01-ae24-b5ddf772cec9")
+	)
+	(junction
 		(at 124.46 189.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f62ad8ca-a5f0-4262-9ae2-4af4db417ffa")
+	)
+	(junction
+		(at 52.07 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fce61ef4-4375-4601-834e-a10bd24a180a")
 	)
 	(junction
 		(at 118.11 260.35)
@@ -1584,12 +1973,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fe8437a7-31e7-4245-8f30-16652aa80693")
-	)
-	(junction
-		(at 59.69 168.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fec9179f-e9fa-4076-bc00-077f8fb6a213")
 	)
 	(junction
 		(at 375.92 132.08)
@@ -1624,6 +2007,10 @@
 	(no_connect
 		(at 63.5 116.84)
 		(uuid "229c543b-4702-4919-8725-335b2afdfced")
+	)
+	(no_connect
+		(at 114.3 166.37)
+		(uuid "29e648a0-6a01-4ae7-9d7c-343a648c6f3d")
 	)
 	(no_connect
 		(at 321.31 99.06)
@@ -1690,6 +2077,10 @@
 		(uuid "9d52b2c2-02ae-4787-a2c5-d884b058fd37")
 	)
 	(no_connect
+		(at 238.76 36.83)
+		(uuid "a23898fc-e3d0-49f1-a790-a9bf26057cd4")
+	)
+	(no_connect
 		(at 187.96 92.71)
 		(uuid "a9fe9857-0ab4-48f8-b079-275f1b3fef25")
 	)
@@ -1708,6 +2099,10 @@
 	(no_connect
 		(at 114.3 99.06)
 		(uuid "ba0c10db-a686-498c-af6e-a396e3d201a9")
+	)
+	(no_connect
+		(at 372.11 35.56)
+		(uuid "bb1274e2-b32d-4700-828b-7186bba7b93e")
 	)
 	(no_connect
 		(at 63.5 88.9)
@@ -1771,6 +2166,26 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 48.26) (xy 176.53 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01560a82-6c37-4de9-b1c8-1e64bf7d6ab6")
+	)
+	(wire
+		(pts
+			(xy 297.18 46.99) (xy 297.18 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "019b55b7-6d6a-4da7-8411-74bc8ca5d4f7")
+	)
+	(wire
+		(pts
 			(xy 118.11 127) (xy 118.11 129.54)
 		)
 		(stroke
@@ -1778,6 +2193,16 @@
 			(type default)
 		)
 		(uuid "0240864a-11e9-4ddb-923a-84579d4a70b3")
+	)
+	(wire
+		(pts
+			(xy 60.96 176.53) (xy 60.96 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02710654-ef59-41c7-bbfe-41e8068c9224")
 	)
 	(wire
 		(pts
@@ -1791,6 +2216,26 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 68.58) (xy 43.18 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07ae4a0e-1abb-42ac-84a9-bc78fafd4a22")
+	)
+	(wire
+		(pts
+			(xy 317.5 38.1) (xy 321.31 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08d1e716-a9d6-4e07-afea-1c8a93c7d98b")
+	)
+	(wire
+		(pts
 			(xy 118.11 257.81) (xy 118.11 260.35)
 		)
 		(stroke
@@ -1798,6 +2243,26 @@
 			(type default)
 		)
 		(uuid "0a64e6b0-876f-4e64-a7ef-fa9664c1a755")
+	)
+	(wire
+		(pts
+			(xy 290.83 55.88) (xy 318.77 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b8acb77-b20a-4d44-9ab7-46547231e3d4")
+	)
+	(wire
+		(pts
+			(xy 36.83 166.37) (xy 39.37 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c40e8b6-80ea-47e1-8376-709ffe9bad40")
 	)
 	(wire
 		(pts
@@ -1828,6 +2293,26 @@
 			(type default)
 		)
 		(uuid "0f4d6a65-c32a-4e53-84b4-90879afed543")
+	)
+	(wire
+		(pts
+			(xy 311.15 71.12) (xy 321.31 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "126a3c27-9434-4c84-a99f-8d1cb520f250")
+	)
+	(wire
+		(pts
+			(xy 33.02 68.58) (xy 33.02 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12d98745-7261-41b2-b1d7-cfee87416233")
 	)
 	(wire
 		(pts
@@ -1881,6 +2366,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 45.72) (xy 60.96 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a672a3c-b233-4c3c-9af6-af4aab2c78bd")
+	)
+	(wire
+		(pts
 			(xy 372.11 83.82) (xy 378.46 83.82)
 		)
 		(stroke
@@ -1891,13 +2386,63 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 168.91) (xy 63.5 168.91)
+			(xy 297.18 35.56) (xy 309.88 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1d3de259-d22a-4697-a33a-51bd9e2223ff")
+		(uuid "1d17de06-eefc-43eb-8c82-069d0bf61712")
+	)
+	(wire
+		(pts
+			(xy 290.83 68.58) (xy 290.83 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d63b2e2-159c-4d1c-97ce-ebf7ae823a7c")
+	)
+	(wire
+		(pts
+			(xy 59.69 168.91) (xy 59.69 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d6ad98e-d595-4bbd-a793-2f1870d2f93e")
+	)
+	(wire
+		(pts
+			(xy 59.69 171.45) (xy 63.5 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "200f04e4-70a9-4f5c-b621-dde01b88b256")
+	)
+	(wire
+		(pts
+			(xy 294.64 35.56) (xy 297.18 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "212f6dc1-b511-406b-a9da-4d6bb6c86685")
+	)
+	(wire
+		(pts
+			(xy 167.64 62.23) (xy 187.96 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21e34d18-16b1-49ac-a545-45e9f88ed848")
 	)
 	(wire
 		(pts
@@ -1931,6 +2476,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 35.56) (xy 39.37 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22ee0b9c-1a99-4309-9e3e-8c0b10667dd4")
+	)
+	(wire
+		(pts
 			(xy 185.42 138.43) (xy 187.96 138.43)
 		)
 		(stroke
@@ -1951,6 +2506,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 39.37) (xy 184.15 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28aaa8f3-ebe9-487e-9fbf-ef30468c88fc")
+	)
+	(wire
+		(pts
 			(xy 114.3 214.63) (xy 124.46 214.63)
 		)
 		(stroke
@@ -1958,6 +2523,16 @@
 			(type default)
 		)
 		(uuid "29d7c418-3ba4-42aa-ab0b-38bcbbdf84d6")
+	)
+	(wire
+		(pts
+			(xy 186.69 77.47) (xy 187.96 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a9a9713-3a45-402d-a2e2-f8948cfe76d4")
 	)
 	(wire
 		(pts
@@ -1978,6 +2553,46 @@
 			(type default)
 		)
 		(uuid "2e0dc37f-a8d2-4463-a55c-efa17e83af1f")
+	)
+	(wire
+		(pts
+			(xy 185.42 123.19) (xy 187.96 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f80766e-ec9a-4951-b6de-10e5d06be1bd")
+	)
+	(wire
+		(pts
+			(xy 54.61 76.2) (xy 57.15 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "308a5b81-d165-46b7-84a3-f5d43603c929")
+	)
+	(wire
+		(pts
+			(xy 300.99 60.96) (xy 321.31 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31c67796-583d-41c2-9adb-029eec56abf8")
+	)
+	(wire
+		(pts
+			(xy 53.34 201.93) (xy 63.5 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34417274-037c-4b33-a67e-e308ad1e2c31")
 	)
 	(wire
 		(pts
@@ -2011,7 +2626,27 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 35.56) (xy 59.69 35.56)
+			(xy 187.96 67.31) (xy 177.8 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "375a13fa-963b-4cb7-904b-94a80ae474ce")
+	)
+	(wire
+		(pts
+			(xy 179.07 77.47) (xy 181.61 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "377a5667-9a9b-4ca7-89b9-a1a9f224b035")
+	)
+	(wire
+		(pts
+			(xy 36.83 35.56) (xy 39.37 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2028,6 +2663,26 @@
 			(type default)
 		)
 		(uuid "38ad94ae-6553-411c-b8d5-3bf130158c8f")
+	)
+	(wire
+		(pts
+			(xy 52.07 35.56) (xy 59.69 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39e449b8-1498-4c09-89bc-22ad501e36ca")
+	)
+	(wire
+		(pts
+			(xy 33.02 60.96) (xy 33.02 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aa678f9-b1e6-45ec-908d-01877bc62047")
 	)
 	(wire
 		(pts
@@ -2081,6 +2736,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 66.04) (xy 53.34 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46aa7c86-5af0-4214-9992-87660384f37d")
+	)
+	(wire
+		(pts
 			(xy 59.69 242.57) (xy 63.5 242.57)
 		)
 		(stroke
@@ -2098,6 +2763,16 @@
 			(type default)
 		)
 		(uuid "4af04915-4c60-4c38-9824-964ed38679bd")
+	)
+	(wire
+		(pts
+			(xy 52.07 35.56) (xy 52.07 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b941bf8-51dc-497f-9bba-0eed8695a196")
 	)
 	(wire
 		(pts
@@ -2171,6 +2846,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 168.91) (xy 63.5 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5118e4e1-86b3-4d07-8c3b-7df617380394")
+	)
+	(wire
+		(pts
 			(xy 118.11 242.57) (xy 118.11 247.65)
 		)
 		(stroke
@@ -2188,6 +2873,16 @@
 			(type default)
 		)
 		(uuid "56cd15f4-bc8d-4e91-91e8-e09212dab045")
+	)
+	(wire
+		(pts
+			(xy 184.15 36.83) (xy 184.15 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57d4a99d-f3fe-4f29-a5f6-3c7cdeaa0031")
 	)
 	(wire
 		(pts
@@ -2211,6 +2906,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 166.37) (xy 59.69 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a03ba7e-53c1-4aff-8cc2-326d43100531")
+	)
+	(wire
+		(pts
 			(xy 238.76 133.35) (xy 242.57 133.35)
 		)
 		(stroke
@@ -2218,6 +2923,16 @@
 			(type default)
 		)
 		(uuid "5a466f94-590c-4d06-ab4f-7a091987c7c5")
+	)
+	(wire
+		(pts
+			(xy 309.88 46.99) (xy 309.88 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a8f93ba-c4c3-4c36-a145-c2dca0f5ff59")
 	)
 	(wire
 		(pts
@@ -2261,6 +2976,26 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 36.83) (xy 187.96 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "641791e0-600b-40ff-b774-3b854221a510")
+	)
+	(wire
+		(pts
+			(xy 62.23 76.2) (xy 63.5 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "644e69ba-a49b-45c3-8e10-339bac7f2f48")
+	)
+	(wire
+		(pts
 			(xy 114.3 247.65) (xy 118.11 247.65)
 		)
 		(stroke
@@ -2268,16 +3003,6 @@
 			(type default)
 		)
 		(uuid "647fbbed-c9b2-4de0-bcf5-a790e0d89eb5")
-	)
-	(wire
-		(pts
-			(xy 317.5 35.56) (xy 317.5 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64ffdceb-6e0d-40b0-9978-68bae5291db8")
 	)
 	(wire
 		(pts
@@ -2361,6 +3086,16 @@
 	)
 	(wire
 		(pts
+			(xy 317.5 35.56) (xy 321.31 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6da12f95-9077-48e9-a919-d0b12bad40b8")
+	)
+	(wire
+		(pts
 			(xy 372.11 137.16) (xy 375.92 137.16)
 		)
 		(stroke
@@ -2391,6 +3126,26 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 199.39) (xy 43.18 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "706a5275-961e-4723-bb3e-ae2b0573a78e")
+	)
+	(wire
+		(pts
+			(xy 39.37 166.37) (xy 52.07 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73213237-a300-48f0-a940-7f6cf01276de")
+	)
+	(wire
+		(pts
 			(xy 118.11 260.35) (xy 118.11 262.89)
 		)
 		(stroke
@@ -2398,6 +3153,16 @@
 			(type default)
 		)
 		(uuid "74710232-916d-44e7-93d2-6a72ff092f15")
+	)
+	(wire
+		(pts
+			(xy 59.69 121.92) (xy 63.5 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "756cf176-6f18-4521-a257-021f516b282c")
 	)
 	(wire
 		(pts
@@ -2421,36 +3186,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 39.37) (xy 184.15 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79be6424-9944-4cf6-bb6c-7a4de3d6c006")
-	)
-	(wire
-		(pts
-			(xy 317.5 35.56) (xy 321.31 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b205f3f-196b-4609-8e2d-1b04e3e1cf8c")
-	)
-	(wire
-		(pts
-			(xy 317.5 40.64) (xy 321.31 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b36cbd9-6607-438b-a824-beeb4bf35dde")
-	)
-	(wire
-		(pts
 			(xy 114.3 242.57) (xy 118.11 242.57)
 		)
 		(stroke
@@ -2471,6 +3206,16 @@
 	)
 	(wire
 		(pts
+			(xy 62.23 207.01) (xy 63.5 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e08ba6a-39da-43e8-a8e5-a4bd55d4c3d0")
+	)
+	(wire
+		(pts
 			(xy 250.19 73.66) (xy 250.19 82.55)
 		)
 		(stroke
@@ -2481,16 +3226,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 36.83) (xy 184.15 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f6ced4f-5524-4f05-b38b-b802640ab0d0")
-	)
-	(wire
-		(pts
 			(xy 60.96 265.43) (xy 63.5 265.43)
 		)
 		(stroke
@@ -2498,6 +3233,66 @@
 			(type default)
 		)
 		(uuid "803d1b94-1c28-4d05-9813-0db6da3d2771")
+	)
+	(wire
+		(pts
+			(xy 59.69 252.73) (xy 63.5 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82cfab14-50cc-4bdd-a469-b23b5b232388")
+	)
+	(wire
+		(pts
+			(xy 59.69 166.37) (xy 59.69 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "835c085f-302f-4a10-80aa-f234e9bea66e")
+	)
+	(wire
+		(pts
+			(xy 43.18 60.96) (xy 63.5 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "851a439e-ceb8-42bd-8e6b-234fdc60afc3")
+	)
+	(wire
+		(pts
+			(xy 318.77 45.72) (xy 318.77 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "853179d8-8190-49de-8051-b49e1a509ce6")
+	)
+	(wire
+		(pts
+			(xy 185.42 46.99) (xy 185.42 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8af774a6-115c-4ee7-9ede-d714d04daf59")
+	)
+	(wire
+		(pts
+			(xy 321.31 66.04) (xy 311.15 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bd1fbec-36f6-4d46-b710-32458e04e6d1")
 	)
 	(wire
 		(pts
@@ -2571,13 +3366,13 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 36.83) (xy 184.15 39.37)
+			(xy 317.5 38.1) (xy 317.5 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "95adf9c1-3324-4e6c-962b-28e0a9242f38")
+		(uuid "92df3dfc-de06-46fd-a36f-1ecfca33df48")
 	)
 	(wire
 		(pts
@@ -2608,6 +3403,16 @@
 			(type default)
 		)
 		(uuid "978f3289-09f8-45cd-8e5a-2b733c9f2378")
+	)
+	(wire
+		(pts
+			(xy 166.37 36.83) (xy 166.37 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98d46157-a4ce-4091-af03-7ff5da5efa67")
 	)
 	(wire
 		(pts
@@ -2701,6 +3506,26 @@
 	)
 	(wire
 		(pts
+			(xy 300.99 68.58) (xy 300.99 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a39ad748-4828-4352-9cf3-29e2c6edf11f")
+	)
+	(wire
+		(pts
+			(xy 185.42 57.15) (xy 187.96 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a42571fd-30f6-490b-8da1-90627c040ddc")
+	)
+	(wire
+		(pts
 			(xy 124.46 58.42) (xy 124.46 68.58)
 		)
 		(stroke
@@ -2708,6 +3533,16 @@
 			(type default)
 		)
 		(uuid "a4a8bb98-d003-4567-9f13-c8758a300fd5")
+	)
+	(wire
+		(pts
+			(xy 63.5 196.85) (xy 53.34 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6440b33-1cf1-48dc-bf84-da2179848103")
 	)
 	(wire
 		(pts
@@ -2721,6 +3556,16 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 36.83) (xy 176.53 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a750f947-6169-4648-a324-1a54d065b8f3")
+	)
+	(wire
+		(pts
 			(xy 59.69 40.64) (xy 63.5 40.64)
 		)
 		(stroke
@@ -2731,13 +3576,23 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 38.1) (xy 321.31 38.1)
+			(xy 60.96 55.88) (xy 63.5 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a8d4774e-a87c-4dc3-8918-d037d56fd799")
+		(uuid "a83adb34-4603-433f-af02-31e43c989f5d")
+	)
+	(wire
+		(pts
+			(xy 59.69 166.37) (xy 63.5 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8be29d4-6d4b-4d30-b738-5680540e96ba")
 	)
 	(wire
 		(pts
@@ -2751,13 +3606,13 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 36.83) (xy 187.96 36.83)
+			(xy 39.37 177.8) (xy 39.37 179.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ab585dcd-a788-41b2-b2e3-bdba37488359")
+		(uuid "a9415db5-ea3e-48ab-9ec8-a20d84439c40")
 	)
 	(wire
 		(pts
@@ -2791,6 +3646,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 177.8) (xy 52.07 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1209b12-216a-46d6-a0dc-f4785b8de036")
+	)
+	(wire
+		(pts
 			(xy 317.5 134.62) (xy 321.31 134.62)
 		)
 		(stroke
@@ -2801,13 +3666,13 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 166.37) (xy 59.69 168.91)
+			(xy 297.18 35.56) (xy 297.18 39.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b36fa4b7-8a62-4a30-aa28-5c859235efaa")
+		(uuid "b2a59116-f038-4a12-a342-936f88518e95")
 	)
 	(wire
 		(pts
@@ -2821,6 +3686,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 186.69) (xy 63.5 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8efb9a7-f760-464d-bad7-7cd78e1b63de")
+	)
+	(wire
+		(pts
 			(xy 250.19 85.09) (xy 250.19 82.55)
 		)
 		(stroke
@@ -2831,13 +3706,33 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 166.37) (xy 63.5 166.37)
+			(xy 321.31 45.72) (xy 318.77 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b9dd4359-3f33-4d26-a4fc-33c8c8f538d1")
+		(uuid "ba2ba933-3a73-48ba-bb76-a43cc5854aec")
+	)
+	(wire
+		(pts
+			(xy 167.64 69.85) (xy 167.64 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb7c26f3-5bed-412d-9f5a-20897e3e7296")
+	)
+	(wire
+		(pts
+			(xy 176.53 36.83) (xy 184.15 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbbc37f2-c778-4640-a08c-58a49bf01839")
 	)
 	(wire
 		(pts
@@ -2861,6 +3756,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 36.83) (xy 166.37 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be679212-71a6-4e15-b4fe-deeb9630ee74")
+	)
+	(wire
+		(pts
 			(xy 124.46 81.28) (xy 124.46 73.66)
 		)
 		(stroke
@@ -2868,6 +3773,16 @@
 			(type default)
 		)
 		(uuid "c0cec1e6-88e5-459e-a9d3-041d7d4510d4")
+	)
+	(wire
+		(pts
+			(xy 33.02 55.88) (xy 60.96 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c180a61f-7238-46a6-80ac-9dfd16b71057")
 	)
 	(wire
 		(pts
@@ -2888,6 +3803,56 @@
 			(type default)
 		)
 		(uuid "c2e141e3-ae84-4251-bb15-9bb4fe47be62")
+	)
+	(wire
+		(pts
+			(xy 39.37 46.99) (xy 39.37 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2e4e146-d193-4d88-a07c-50c3a08813ef")
+	)
+	(wire
+		(pts
+			(xy 166.37 36.83) (xy 176.53 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3803969-8cc9-41d4-b65d-168de8c52014")
+	)
+	(wire
+		(pts
+			(xy 290.83 60.96) (xy 290.83 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3997c12-f5b4-46e5-a47b-9ebb5c0512ba")
+	)
+	(wire
+		(pts
+			(xy 317.5 35.56) (xy 317.5 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3ab891f-53b6-4e0f-82fe-228230d0b063")
+	)
+	(wire
+		(pts
+			(xy 33.02 186.69) (xy 60.96 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c40abb8a-b29f-47cc-b09e-bc16cb1d4278")
 	)
 	(wire
 		(pts
@@ -2921,13 +3886,13 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 166.37) (xy 59.69 166.37)
+			(xy 63.5 176.53) (xy 60.96 176.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c7abf1f4-a8a4-48df-b0a1-9b458876d8de")
+		(uuid "c812c4c0-bdf0-4bc3-af37-b6d645bbd6e7")
 	)
 	(wire
 		(pts
@@ -2941,6 +3906,26 @@
 	)
 	(wire
 		(pts
+			(xy 317.5 40.64) (xy 321.31 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9481a85-86a0-4d37-94a5-a865a68cc011")
+	)
+	(wire
+		(pts
+			(xy 309.88 35.56) (xy 317.5 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc3606bb-16f4-4d43-afa8-d9043ad3ddef")
+	)
+	(wire
+		(pts
 			(xy 238.76 59.69) (xy 250.19 59.69)
 		)
 		(stroke
@@ -2948,6 +3933,26 @@
 			(type default)
 		)
 		(uuid "ccd33cff-8861-4b19-a87c-b3bc9c212e91")
+	)
+	(wire
+		(pts
+			(xy 54.61 207.01) (xy 57.15 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cffbaa18-ea5b-4abe-b593-d11679e31c66")
+	)
+	(wire
+		(pts
+			(xy 184.15 41.91) (xy 187.96 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d020f11d-8223-4414-aa5c-56c618989529")
 	)
 	(wire
 		(pts
@@ -3031,6 +4036,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 57.15) (xy 185.42 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da9fe953-4703-4cd4-9308-985dcbdcc312")
+	)
+	(wire
+		(pts
 			(xy 242.57 133.35) (xy 242.57 138.43)
 		)
 		(stroke
@@ -3041,13 +4056,23 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 39.37) (xy 187.96 39.37)
+			(xy 43.18 191.77) (xy 63.5 191.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "db0d29e7-2804-49f6-a7b9-48cb37e11ada")
+		(uuid "db1b7252-987b-432e-a287-186f9072b569")
+	)
+	(wire
+		(pts
+			(xy 33.02 191.77) (xy 33.02 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbbc77cb-5fdf-4d12-a6e0-23eec21a1fc5")
 	)
 	(wire
 		(pts
@@ -3061,7 +4086,17 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 83.82) (xy 63.5 83.82)
+			(xy 52.07 166.37) (xy 52.07 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc88dd2e-0578-4202-969d-9453170a6d71")
+	)
+	(wire
+		(pts
+			(xy 54.61 83.82) (xy 63.5 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3071,13 +4106,33 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 171.45) (xy 63.5 171.45)
+			(xy 317.5 121.92) (xy 321.31 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "df4ee10f-abc4-4e15-ba97-e28639f7da6e")
+		(uuid "dd27eb2b-e195-47a0-9ce0-65b12f0faf76")
+	)
+	(wire
+		(pts
+			(xy 184.15 39.37) (xy 187.96 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dde2b0cb-2c32-4867-bf61-70d682734fde")
+	)
+	(wire
+		(pts
+			(xy 309.88 35.56) (xy 309.88 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de566d8c-d7c2-4ee2-8393-6a382bda595f")
 	)
 	(wire
 		(pts
@@ -3098,6 +4153,26 @@
 			(type default)
 		)
 		(uuid "e0586bc1-9c43-4eae-9eff-759638f9603f")
+	)
+	(wire
+		(pts
+			(xy 53.34 71.12) (xy 63.5 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2007f31-db94-4540-848a-c1ce17c6a825")
+	)
+	(wire
+		(pts
+			(xy 52.07 46.99) (xy 52.07 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2bb5578-a57e-44bb-8833-2c8a85937aa7")
 	)
 	(wire
 		(pts
@@ -3131,16 +4206,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 41.91) (xy 187.96 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9296767-8c0f-441c-a31e-3d278af830ae")
-	)
-	(wire
-		(pts
 			(xy 114.3 201.93) (xy 116.84 201.93)
 		)
 		(stroke
@@ -3158,6 +4223,26 @@
 			(type default)
 		)
 		(uuid "e9437bfa-39c6-4dd8-921f-2336b1d48d8c")
+	)
+	(wire
+		(pts
+			(xy 39.37 166.37) (xy 39.37 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9d0a9e5-829a-4c88-a816-6c0efd7620eb")
+	)
+	(wire
+		(pts
+			(xy 312.42 76.2) (xy 314.96 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eacaad56-f274-458c-b693-75f4fb7ffb12")
 	)
 	(wire
 		(pts
@@ -3211,13 +4296,23 @@
 	)
 	(wire
 		(pts
-			(xy 316.23 35.56) (xy 317.5 35.56)
+			(xy 166.37 48.26) (xy 166.37 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ee61a841-33cc-455c-8907-c7b0f4442fd7")
+		(uuid "edf965e2-16f0-497a-aa7f-3786998ea9cd")
+	)
+	(wire
+		(pts
+			(xy 33.02 199.39) (xy 33.02 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eea15aa2-63ed-41a6-a96e-e6d363369398")
 	)
 	(wire
 		(pts
@@ -3231,6 +4326,46 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 72.39) (xy 187.96 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0dac2f4-e45f-4026-91d5-02b9aa59d9ec")
+	)
+	(wire
+		(pts
+			(xy 318.77 55.88) (xy 321.31 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1e3b641-f01e-4e10-bf37-32af76080822")
+	)
+	(wire
+		(pts
+			(xy 157.48 62.23) (xy 157.48 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f51427d5-a1e6-4903-8e2d-3c0851c92a4a")
+	)
+	(wire
+		(pts
+			(xy 39.37 35.56) (xy 52.07 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f51fb272-1176-4ac3-81cc-6ab7113bdd82")
+	)
+	(wire
+		(pts
 			(xy 59.69 127) (xy 63.5 127)
 		)
 		(stroke
@@ -3241,13 +4376,13 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 168.91) (xy 59.69 171.45)
+			(xy 320.04 76.2) (xy 321.31 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f638e66a-858f-47bd-aa7e-3238ad5e9568")
+		(uuid "f70fe752-829a-4d81-9a76-eacd922e2644")
 	)
 	(wire
 		(pts
@@ -3261,13 +4396,23 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 38.1) (xy 317.5 40.64)
+			(xy 157.48 69.85) (xy 157.48 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f846d137-193d-404e-8e6f-78c82f62d01e")
+		(uuid "f7eee747-124d-4953-b965-4279a314069e")
+	)
+	(wire
+		(pts
+			(xy 63.5 45.72) (xy 60.96 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8563c86-902c-4119-b68e-65602a2a24c8")
 	)
 	(wire
 		(pts
@@ -3301,6 +4446,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 46.99) (xy 185.42 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb33d2e4-3297-449e-8a29-96eed9c96764")
+	)
+	(wire
+		(pts
 			(xy 60.96 267.97) (xy 63.5 267.97)
 		)
 		(stroke
@@ -3330,17 +4485,6 @@
 		)
 		(uuid "05218a3c-8bea-4421-897b-db084a2bce33")
 	)
-	(hierarchical_label "VBATT"
-		(shape input)
-		(at 182.88 36.83 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "086476f9-4e83-4ce0-a0bf-2651ef590690")
-	)
 	(hierarchical_label "MOTORDRIVER_SCL"
 		(shape input)
 		(at 317.5 134.62 180)
@@ -3363,6 +4507,17 @@
 		)
 		(uuid "0d8b922a-19c7-488a-9571-af0fadfcf294")
 	)
+	(hierarchical_label "VBATT"
+		(shape input)
+		(at 36.83 166.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "11539e24-6dc1-4b99-8569-61b53fa694af")
+	)
 	(hierarchical_label "MOTORDRIVER_SDA"
 		(shape bidirectional)
 		(at 317.5 137.16 180)
@@ -3374,6 +4529,17 @@
 		)
 		(uuid "17016d08-0f44-481a-831d-9e2ca2714808")
 	)
+	(hierarchical_label "FG2"
+		(shape output)
+		(at 185.42 123.19 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1ddb3c5d-b1e9-4642-964f-473385e243e9")
+	)
 	(hierarchical_label "DIR2"
 		(shape input)
 		(at 181.61 113.03 180)
@@ -3384,6 +4550,17 @@
 			(justify right)
 		)
 		(uuid "22ae889c-69b8-4643-8378-8273e6a1e8b7")
+	)
+	(hierarchical_label "VBATT"
+		(shape input)
+		(at 179.07 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2415c9ce-fa54-4bce-9a84-7d524ae3cc88")
 	)
 	(hierarchical_label "MOTORDRIVER_SCL"
 		(shape input)
@@ -3431,14 +4608,14 @@
 	)
 	(hierarchical_label "VBATT"
 		(shape input)
-		(at 58.42 166.37 180)
+		(at 54.61 207.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "330aea67-5155-44ad-a1c8-db225cb6ff5d")
+		(uuid "3302050a-befd-4047-bb76-f8b570c1d5e8")
 	)
 	(hierarchical_label "DIR4"
 		(shape input)
@@ -3450,6 +4627,17 @@
 			(justify right)
 		)
 		(uuid "36406973-015a-4496-b6e7-b025946cfb78")
+	)
+	(hierarchical_label "VBATT"
+		(shape input)
+		(at 54.61 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "394cca9d-820d-4084-beb3-9976f879755b")
 	)
 	(hierarchical_label "MOTORDRIVER_SCL"
 		(shape input)
@@ -3495,17 +4683,6 @@
 		)
 		(uuid "5566b88a-91a0-496a-b95e-d148c7ba4e73")
 	)
-	(hierarchical_label "VBATT"
-		(shape input)
-		(at 316.23 35.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "58b5a350-e8c2-4cd7-b8c5-661f422bc4d4")
-	)
 	(hierarchical_label "MOTORDRIVER_SDA"
 		(shape bidirectional)
 		(at 60.96 267.97 180)
@@ -3517,6 +4694,28 @@
 		)
 		(uuid "5ab4c2cf-0df6-4980-ba90-f390827ec043")
 	)
+	(hierarchical_label "VBATT"
+		(shape input)
+		(at 163.83 36.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5ec2e834-b8a8-4b8b-8e15-e4276c5e1fbb")
+	)
+	(hierarchical_label "VBATT"
+		(shape input)
+		(at 312.42 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "644bd6dc-5914-4cf0-a245-d60826337f06")
+	)
 	(hierarchical_label "nFAULT2"
 		(shape input)
 		(at 185.42 128.27 180)
@@ -3527,6 +4726,17 @@
 			(justify right)
 		)
 		(uuid "6f3d0992-b607-4b15-961f-ff952bc5ba7a")
+	)
+	(hierarchical_label "FG1"
+		(shape output)
+		(at 59.69 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7eecff20-01e8-42ca-b525-308ffbb0d197")
 	)
 	(hierarchical_label "nFAULT3"
 		(shape input)
@@ -3550,6 +4760,17 @@
 		)
 		(uuid "87b7f6db-82eb-4d39-823f-132f9fe9e1b5")
 	)
+	(hierarchical_label "FG3"
+		(shape output)
+		(at 317.5 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "95ee405c-58d0-4b4f-8931-c527945140b0")
+	)
 	(hierarchical_label "DRVOFF"
 		(shape input)
 		(at 118.11 176.53 0)
@@ -3572,6 +4793,17 @@
 		)
 		(uuid "a8002db0-286f-412f-982c-6f2751460d61")
 	)
+	(hierarchical_label "FG4"
+		(shape output)
+		(at 59.69 252.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "aa1ec71f-73eb-4c33-80f2-51c26e725904")
+	)
 	(hierarchical_label "SPEED_WAKE2"
 		(shape input)
 		(at 182.88 85.09 180)
@@ -3585,7 +4817,7 @@
 	)
 	(hierarchical_label "SPEED_WAKE1"
 		(shape input)
-		(at 59.69 83.82 180)
+		(at 54.61 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3596,7 +4828,18 @@
 	)
 	(hierarchical_label "VBATT"
 		(shape input)
-		(at 58.42 35.56 180)
+		(at 294.64 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d98bb966-3610-4698-92d6-8e053114c858")
+	)
+	(hierarchical_label "VBATT"
+		(shape input)
+		(at 36.83 35.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3626,6 +4869,557 @@
 			(justify right)
 		)
 		(uuid "fedfc474-d3e0-4c0b-8054-648f49f1f2dc")
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 43.18 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "018d09e0-5e36-4fb6-8168-f65c92924e05")
+		(property "Reference" "#PWR075"
+			(at 43.18 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 43.18 74.422 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 43.18 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9503734-a124-4659-88d5-ba0c6a16fe6b")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR075")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 52.07 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "05e6318f-ab9c-4deb-8d22-d13bd1cad7d7")
+		(property "Reference" "#PWR073"
+			(at 52.07 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 52.07 52.578 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 52.07 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f2a914d8-fa67-4f87-ba43-7fed347931ab")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR073")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 33.02 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0afb2c8c-8579-4dd9-b214-49ad7c89801d")
+		(property "Reference" "#PWR085"
+			(at 33.02 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 33.02 205.232 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 33.02 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df10b648-babc-439e-9b28-e20f49dcdcd6")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR085")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 317.5 76.2 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "11a4007e-0f54-4813-bffd-ef8011d6da01")
+		(property "Reference" "C50"
+			(at 319.532 79.502 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 319.532 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 317.5 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 317.5 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f7fe07d-98e1-4c6b-aa62-2d6ef7080dae")
+		)
+		(pin "2"
+			(uuid "821cc138-29f5-4269-afd1-7aba6f73ff45")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 33.02 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1947af04-7de1-4f3f-8e1c-f0897c3d4b38")
+		(property "Reference" "C36"
+			(at 36.322 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 36.322 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 33.9852 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 33.02 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bb2c1973-c42d-4084-8e9b-f79e8caeac10")
+		)
+		(pin "2"
+			(uuid "2f8cb4bf-0d0e-472a-a2cf-eb3913f7522f")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 167.64 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "24f98d77-d23a-45e3-9559-d9fc532aede1")
+		(property "Reference" "C41"
+			(at 170.942 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 170.942 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 168.6052 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 167.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d470ba35-445b-4ca3-b98c-96b53193d667")
+		)
+		(pin "2"
+			(uuid "cf85e040-e23a-41ed-becb-1a08c1c34d62")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 33.02 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "261a6f7c-7622-48c3-b7c5-c45b16c94df9")
+		(property "Reference" "#PWR076"
+			(at 33.02 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 33.02 74.422 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 33.02 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa816a63-a98a-413e-8c3e-3a06f84cfa87")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR076")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
@@ -3707,6 +5501,87 @@
 			(project "Drone Board"
 				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
 					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 184.15 77.47 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "375bcb79-cf13-446e-8be5-142688ad9bf3")
+		(property "Reference" "C44"
+			(at 186.182 80.772 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 186.182 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 184.15 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 184.15 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb082d1b-5b8d-4cb4-b03d-0eaec30f10e6")
+		)
+		(pin "2"
+			(uuid "b35c6375-8271-4f63-863c-436bbd029fe4")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -3875,6 +5750,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 300.99 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "48b560d9-7176-4cea-859a-0e8d16e07767")
+		(property "Reference" "C47"
+			(at 304.292 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 304.292 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 301.9552 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 300.99 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 300.99 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d80ff2d6-afe9-4881-9b07-819cb816e625")
+		)
+		(pin "2"
+			(uuid "a0a2123c-4af7-4652-8d1a-b3a4057f0160")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:Earth")
 		(at 171.45 110.49 0)
 		(unit 1)
@@ -3953,6 +5909,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:Earth")
+		(at 300.99 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "52d07e58-4edf-42c2-88c3-4a040baf2014")
+		(property "Reference" "#PWR083"
+			(at 300.99 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 300.736 74.676 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 300.99 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 300.99 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 300.99 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51af01bf-ef4c-487c-b0db-d151e22deda1")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Drone_sym:MCF8316A1VRGFR")
 		(at 63.5 35.56 0)
 		(unit 1)
@@ -3984,7 +6017,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Drone_Fp:RGF0040E-MFG"
+		(property "Footprint" "RGF0040E-IPC_A"
 			(at 63.5 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4152,6 +6185,168 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 53.34 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "554690c5-4b85-4bef-8f0d-8f20f2658576")
+		(property "Reference" "C37"
+			(at 56.642 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47nF"
+			(at 56.642 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 53.34 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 53.34 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3079e90-7c46-4a40-a630-35a324607762")
+		)
+		(pin "2"
+			(uuid "172e505c-f1c5-46fe-8f51-2e2d8462fddb")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 33.02 195.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5aeac2c0-afd9-4911-96c4-5126a10d451b")
+		(property "Reference" "C51"
+			(at 36.322 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 36.322 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 33.9852 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 33.02 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e715669-7b66-4ec8-9441-8739758dc227")
+		)
+		(pin "2"
+			(uuid "31a8bfa5-da74-4d13-95b1-342b31b085ab")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Drone_sym:MCF8316A1VRGFR")
 		(at 321.31 35.56 0)
 		(unit 1)
@@ -4183,7 +6378,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Drone_Fp:RGF0040E-MFG"
+		(property "Footprint" "RGF0040E-IPC_A"
 			(at 321.31 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4507,6 +6702,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 39.37 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "65fbdd1c-ad92-4126-b9e7-b3962806ae61")
+		(property "Reference" "C52"
+			(at 42.672 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 42.672 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 40.3352 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 39.37 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82193fa6-eece-4586-bb2f-db3957c7ac31")
+		)
+		(pin "2"
+			(uuid "9b32d581-4b9c-4c14-a992-ff1697863b44")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
 		(at 129.54 199.39 0)
 		(unit 1)
@@ -4592,6 +6868,164 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 290.83 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "67529715-b893-45f3-a832-c357fce42f33")
+		(property "Reference" "C45"
+			(at 294.132 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 294.132 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 291.7952 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 290.83 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 290.83 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c739fef5-aed6-4b63-9e34-2fca8276f0f9")
+		)
+		(pin "2"
+			(uuid "7b71b816-24e4-4602-ba33-648c3bdd2f95")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 167.64 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6853b44e-1210-47a5-a65b-99ebc2eec37c")
+		(property "Reference" "#PWR079"
+			(at 167.64 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 167.64 76.454 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 167.64 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 167.64 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a454abd6-691f-498d-8cf2-0a5846c2d318")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR079")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:Earth")
 		(at 48.26 240.03 0)
 		(unit 1)
@@ -4670,6 +7104,646 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 43.18 195.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6dba0cfb-dc10-4043-a23c-cb3416bcd6a6")
+		(property "Reference" "C53"
+			(at 46.482 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 46.482 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 44.1452 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 43.18 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa960838-bbff-4eab-bcbf-5c01cde79a50")
+		)
+		(pin "2"
+			(uuid "28698ebf-b946-4a98-9f2a-18c424ab93a5")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 39.37 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "70f77706-f6af-4431-9bba-8c0f0b39ed29")
+		(property "Reference" "C34"
+			(at 42.672 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 42.672 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 40.3352 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 39.37 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "74957d4b-e568-402e-9f73-371edf15b3b6")
+		)
+		(pin "2"
+			(uuid "7254b93b-df8f-41d2-bcdb-2e9bb8bf978d")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 43.18 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d980c8e-f095-463b-9f2f-17fb0d627069")
+		(property "Reference" "C35"
+			(at 46.482 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 46.482 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 44.1452 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 43.18 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2463f52d-6bdb-4d71-bee7-e720cad3146b")
+		)
+		(pin "2"
+			(uuid "3f7b22ca-2e6f-4794-ae26-184169d98831")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 157.48 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7f7d7363-5918-403f-9a8d-72fa0868945f")
+		(property "Reference" "C39"
+			(at 160.782 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 160.782 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 158.4452 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 157.48 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db38dd88-bdbe-4d99-8b7c-91086b5d3752")
+		)
+		(pin "2"
+			(uuid "013727e3-a7ef-43f4-8d0b-4085ed57235b")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 43.18 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "82954b2a-5b8d-41ec-a09f-bf15a9690ef7")
+		(property "Reference" "#PWR087"
+			(at 43.18 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 43.18 205.232 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 43.18 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f714fb79-c3e2-401d-8139-eeffd1506ba7")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR087")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 39.37 179.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8648a028-5b9f-46a7-8f8f-5d9b8499335b")
+		(property "Reference" "#PWR086"
+			(at 39.37 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 39.37 183.642 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 39.37 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ebbe64d7-7cab-4bfd-a81b-34f97d30f1c0")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR086")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 166.37 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8742cd88-222a-49e1-8e87-6c1d384ab681")
+		(property "Reference" "C40"
+			(at 169.672 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 169.672 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 167.3352 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 166.37 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4dc454d1-e30f-41eb-b2fb-b3db6ba17d18")
+		)
+		(pin "2"
+			(uuid "a94d5bf8-96a1-4787-98d9-55ab1315cbb7")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 53.34 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "898301a3-8f24-4c4f-b45c-269bb2363b5d")
+		(property "Reference" "C55"
+			(at 56.642 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47nF"
+			(at 56.642 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 53.34 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 53.34 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1dd91e10-25dd-440a-85a9-533e2e5fd749")
+		)
+		(pin "2"
+			(uuid "f8bd77d4-bc06-40b8-ab2c-05e2479d838d")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:Earth")
 		(at 242.57 138.43 0)
 		(unit 1)
@@ -4692,7 +7766,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 499.11 15.24 0)
+			(at 242.57 143.002 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4747,6 +7821,245 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 52.07 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "95d5f5d6-0e4a-4d60-9942-dd3f27874ed7")
+		(property "Reference" "C33"
+			(at 55.372 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 55.372 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 53.0352 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 52.07 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30e01597-4310-4df4-9800-378b02f7aa3c")
+		)
+		(pin "2"
+			(uuid "a9e28346-cd8b-449a-9a67-87f8da69dac2")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 59.69 76.2 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "968acc3d-f7a1-4362-bbd7-97ac7078bfe7")
+		(property "Reference" "C38"
+			(at 61.722 79.502 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 61.722 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 59.69 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 59.69 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd08b888-8470-4375-8644-e7ce041f6036")
+		)
+		(pin "2"
+			(uuid "18ca7a3c-0fde-41a1-a7c2-905755411708")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 52.07 179.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9f48d4e1-951d-4030-8835-c8b1b455bdca")
+		(property "Reference" "#PWR088"
+			(at 52.07 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 51.816 183.642 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 52.07 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c3736fa-faad-49fd-9c36-1cee5bc83f96")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR088")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:Earth")
 		(at 118.11 267.97 0)
 		(unit 1)
@@ -4769,7 +8082,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 374.65 144.78 0)
+			(at 118.11 272.034 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4855,7 +8168,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Drone_Fp:RGF0040E-MFG"
+		(property "Footprint" "RGF0040E-IPC_A"
 			(at 187.96 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -5023,6 +8336,792 @@
 		)
 	)
 	(symbol
+		(lib_id "power:Earth")
+		(at 166.37 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b3f8cf6f-68cb-44ee-a80c-a81dc2449a19")
+		(property "Reference" "#PWR078"
+			(at 166.37 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 166.37 53.848 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 166.37 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 166.37 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a52cb19-daa4-497f-aa71-d13a298dc67c")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR078")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 52.07 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b4abe9b3-2dd7-49b2-9f80-0b9e615dbe8e")
+		(property "Reference" "C54"
+			(at 55.372 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 55.372 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 53.0352 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 52.07 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0faa6fba-64f5-4516-b852-82cfdc95c7f4")
+		)
+		(pin "2"
+			(uuid "668bf672-eb3e-4819-8a98-63428eca2bdb")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 176.53 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b5b92f25-93d9-421c-980f-4eaf66217998")
+		(property "Reference" "C42"
+			(at 179.832 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 179.832 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 177.4952 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 176.53 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9615d719-b7ae-42f5-adae-d97885dd4005")
+		)
+		(pin "2"
+			(uuid "d6cde7bc-a62d-4110-8ed9-4ca1b224ec37")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 177.8 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb168f5e-e03c-44a8-9cf7-4940057352f4")
+		(property "Reference" "C43"
+			(at 181.102 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47nF"
+			(at 181.102 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 177.8 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 177.8 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3d8bec9-b5e2-4047-a979-931e267987ff")
+		)
+		(pin "2"
+			(uuid "9e3ccb6b-35d3-44aa-9833-9d961b5458ff")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 309.88 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "be69d002-16b3-4f70-a98e-174f3c0c2793")
+		(property "Reference" "#PWR084"
+			(at 309.88 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 309.88 53.086 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 309.88 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 309.88 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fee39975-7b4e-4893-9c36-7964f5645303")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR084")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 297.18 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c96d5b8e-1aab-4996-bc7b-db3f2d2e75dd")
+		(property "Reference" "C46"
+			(at 300.482 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 300.482 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 298.1452 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 297.18 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 297.18 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30c51551-866e-453c-9561-bc238016d041")
+		)
+		(pin "2"
+			(uuid "96207b0a-bee9-4a08-9af0-24e57f4947c3")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 157.48 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca849039-af17-407f-92cb-b38ba98d196e")
+		(property "Reference" "#PWR077"
+			(at 157.48 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 157.48 76.454 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 157.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 157.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b2132f5b-6745-40a4-aaac-6cd61c83552f")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR077")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 176.53 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cebb727a-a1d7-4a36-a898-30af1200ecfc")
+		(property "Reference" "#PWR080"
+			(at 176.53 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 176.53 53.848 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 176.53 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f663ec0f-b96d-4c80-b7f1-fde7080913b1")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR080")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 290.83 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d6c456bf-4b95-4f4b-bd04-806c377783a2")
+		(property "Reference" "#PWR081"
+			(at 290.83 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 290.576 74.676 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 290.83 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 290.83 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 290.83 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "585dfdcb-1a59-4c9f-a5e0-f5179d5162ce")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR081")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 297.18 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "daa3222c-acc5-4752-9fa9-5dd184a12fcd")
+		(property "Reference" "#PWR082"
+			(at 297.18 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 297.18 53.086 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 297.18 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 297.18 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 297.18 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a2fd96c2-46cc-4243-b2d7-d3600f958385")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR082")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Drone_sym:MCF8316A1VRGFR")
 		(at 63.5 166.37 0)
 		(unit 1)
@@ -5054,7 +9153,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Drone_Fp:RGF0040E-MFG"
+		(property "Footprint" "RGF0040E-IPC_A"
 			(at 63.5 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -5222,6 +9321,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 311.15 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e9299477-393c-4d28-95ae-0df55064ca34")
+		(property "Reference" "C49"
+			(at 314.452 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47nF"
+			(at 314.452 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 311.15 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 311.15 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 311.15 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6949c56c-d232-4737-9ecc-c2970f27a288")
+		)
+		(pin "2"
+			(uuid "1623f15b-1d24-41ab-b86f-3f6f74606d30")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
 		(at 383.54 69.85 0)
 		(unit 1)
@@ -5307,6 +9487,168 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 309.88 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f29365dd-7eba-4bb3-b06d-76ead1a4127a")
+		(property "Reference" "C48"
+			(at 313.182 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 313.182 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 310.8452 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 309.88 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6c48e45b-cb92-4d64-bbb7-8a3dfdf27e01")
+		)
+		(pin "2"
+			(uuid "b7db877c-ed0b-425f-977a-1ad49a5a5e4c")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 59.69 207.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f45a0b9a-345f-4235-ad2d-cce80854440b")
+		(property "Reference" "C56"
+			(at 61.722 210.312 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 61.722 212.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 59.69 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 59.69 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6ea21be3-15b0-4144-b116-b835fbd67770")
+		)
+		(pin "2"
+			(uuid "586fd5a3-a0e6-448f-b300-5beffa37da47")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "C56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:Earth")
 		(at 46.99 109.22 0)
 		(unit 1)
@@ -5379,6 +9721,83 @@
 			(project "Drone Board"
 				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
 					(reference "#PWR069")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 39.37 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fcd62476-aad8-48f7-88cc-f2d78d4637b5")
+		(property "Reference" "#PWR074"
+			(at 39.37 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 39.37 52.578 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 39.37 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c5cac67-d657-4109-8a01-bf0811efc57d")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/aafd840f-7f0b-4e52-97ce-cbbaf780ab53"
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
