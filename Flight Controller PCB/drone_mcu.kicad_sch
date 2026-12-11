@@ -3409,6 +3409,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 81.28) (xy 252.73 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1db347dc-cb47-413f-bdf5-49f756f093b1")
+	)
+	(wire
+		(pts
 			(xy 213.36 38.1) (xy 213.36 34.29)
 		)
 		(stroke
@@ -3609,13 +3619,13 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 78.74) (xy 241.3 78.74)
+			(xy 233.68 76.2) (xy 236.22 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "461c7c01-df04-49ce-8736-762731c3b508")
+		(uuid "48026d38-c4cd-48e7-8613-dc4032459752")
 	)
 	(wire
 		(pts
@@ -3636,6 +3646,16 @@
 			(type default)
 		)
 		(uuid "4ce07cbe-853c-45e8-af4d-c425c84ab296")
+	)
+	(wire
+		(pts
+			(xy 233.68 78.74) (xy 252.73 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dd14aa7-238d-4154-8206-dd83d156bfbe")
 	)
 	(wire
 		(pts
@@ -3876,16 +3896,6 @@
 			(type default)
 		)
 		(uuid "75a8e18d-4049-4eb4-a3a6-072e6e095c5d")
-	)
-	(wire
-		(pts
-			(xy 233.68 81.28) (xy 241.3 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7723bfd7-c184-46df-b644-5db3dadc5e31")
 	)
 	(wire
 		(pts
@@ -4196,6 +4206,16 @@
 			(type default)
 		)
 		(uuid "bb7820d8-4b78-44d8-a2aa-3e9b9a534c20")
+	)
+	(wire
+		(pts
+			(xy 233.68 73.66) (xy 236.22 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd96830d-64a3-462e-a647-ab6aaaf24e5e")
 	)
 	(wire
 		(pts
@@ -4548,7 +4568,7 @@
 		(uuid "017d6c79-ea5f-42d4-ab97-f1ea0d6a30b5")
 	)
 	(label "SWCLK"
-		(at 241.3 81.28 180)
+		(at 252.73 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4568,7 +4588,7 @@
 		(uuid "4fd0227d-ba4c-4926-b6af-cf033426e91c")
 	)
 	(label "SWDIO"
-		(at 241.3 78.74 180)
+		(at 252.73 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4713,6 +4733,17 @@
 		)
 		(uuid "2d64e325-b037-4074-be43-5f477f25e3fa")
 	)
+	(hierarchical_label "USB_D+"
+		(shape output)
+		(at 236.22 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "346d444a-53d4-4729-9fba-063f409a8724")
+	)
 	(hierarchical_label "nFAULT3"
 		(shape output)
 		(at 236.22 88.9 0)
@@ -4723,6 +4754,17 @@
 			(justify left)
 		)
 		(uuid "4e99d83f-b17f-43db-9742-58f068f8bde8")
+	)
+	(hierarchical_label "USB_D-"
+		(shape output)
+		(at 236.22 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "579c4cdd-651f-472b-ab4c-5698081e201e")
 	)
 	(hierarchical_label "BMP_SDA"
 		(shape bidirectional)
