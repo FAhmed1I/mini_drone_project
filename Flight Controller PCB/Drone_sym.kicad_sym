@@ -401,7 +401,7 @@
 		(symbol "BQ29200DRBR_0_1"
 			(polyline
 				(pts
-					(xy 7.62 5.08) (xy 7.62 -15.24)
+					(xy 7.62 5.08) (xy 7.62 -19.05)
 				)
 				(stroke
 					(width 0.127)
@@ -413,7 +413,7 @@
 			)
 			(polyline
 				(pts
-					(xy 7.62 -15.24) (xy 63.5 -15.24)
+					(xy 7.62 -19.05) (xy 63.5 -19.05)
 				)
 				(stroke
 					(width 0.127)
@@ -437,7 +437,7 @@
 			)
 			(polyline
 				(pts
-					(xy 63.5 -15.24) (xy 63.5 5.08)
+					(xy 63.5 -19.05) (xy 63.5 5.08)
 				)
 				(stroke
 					(width 0.127)
@@ -448,7 +448,7 @@
 				)
 			)
 			(pin input line
-				(at 0 0 0)
+				(at 0 2.54 0)
 				(length 7.62)
 				(name "VC2"
 					(effects
@@ -466,7 +466,7 @@
 				)
 			)
 			(pin input line
-				(at 0 -2.54 0)
+				(at 0 -5.08 0)
 				(length 7.62)
 				(name "VC1"
 					(effects
@@ -484,7 +484,7 @@
 				)
 			)
 			(pin input line
-				(at 0 -5.08 0)
+				(at 0 -12.7 0)
 				(length 7.62)
 				(name "VC1_CB"
 					(effects
@@ -502,7 +502,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -7.62 0)
+				(at 0 -16.51 0)
 				(length 7.62)
 				(name "CD"
 					(effects
@@ -520,7 +520,7 @@
 				)
 			)
 			(pin power_in line
-				(at 71.12 -10.16 180)
+				(at 71.12 -11.43 180)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -538,7 +538,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 71.12 -7.62 180)
+				(at 71.12 -8.89 180)
 				(length 7.62)
 				(name "*CB_EN"
 					(effects
@@ -556,7 +556,7 @@
 				)
 			)
 			(pin power_in line
-				(at 71.12 -5.08 180)
+				(at 71.12 2.54 180)
 				(length 7.62)
 				(name "VDD"
 					(effects
@@ -574,7 +574,7 @@
 				)
 			)
 			(pin output line
-				(at 71.12 -2.54 180)
+				(at 71.12 -1.27 180)
 				(length 7.62)
 				(name "OUT"
 					(effects
@@ -592,7 +592,7 @@
 				)
 			)
 			(pin power_in line
-				(at 71.12 0 180)
+				(at 71.12 -13.97 180)
 				(length 7.62)
 				(name "EPAD"
 					(effects
