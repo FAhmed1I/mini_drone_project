@@ -53,7 +53,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_fffffff7_ffffffdf",
+    "visible_layers": "ffffffff_ffffffff_fffffff7_ffffff5f",
     "zone_display_mode": 0
   },
   "git": {
@@ -96,16 +96,18 @@
       11
     ],
     "col_widths": [
-      53,
-      53,
-      75,
-      61,
-      65,
-      77,
-      66,
-      64,
-      31,
-      33
+      258,
+      243,
+      150,
+      106,
+      150,
+      150,
+      150,
+      112,
+      150,
+      150,
+      150,
+      150
     ],
     "custom_group_rules": [],
     "expanded_rows": [],

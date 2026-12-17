@@ -690,7 +690,7 @@
         "uuid": "11d338fc-6b4d-4a31-a103-caeefef24b64"
       }
     ],
-    "used_designators": "#PWR99-102,R28,C57-58",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
@@ -700,7 +700,7 @@
     ],
     [
       "4d9144b4-a44c-4af5-85d6-3091f1a8ea9c",
-      "BMS & USB"
+      "Intake Headers (page 2)"
     ],
     [
       "9becbaae-253d-4a3f-b59a-f808893cf842",

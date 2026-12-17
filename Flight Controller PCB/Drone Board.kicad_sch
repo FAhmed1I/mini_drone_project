@@ -390,7 +390,7 @@
 			(color 75 154 255 0.4)
 		)
 		(uuid "4d9144b4-a44c-4af5-85d6-3091f1a8ea9c")
-		(property "Sheetname" "BMS & USB"
+		(property "Sheetname" "Intake Headers (page 2)"
 			(at 35.56 34.8484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -402,7 +402,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "drone_bms.kicad_sch"
+		(property "Sheetfile" "drone_intakes.kicad_sch"
 			(at 35.56 64.0846 0)
 			(show_name no)
 			(do_not_autoplace no)

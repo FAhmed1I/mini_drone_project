@@ -1789,12 +1789,6 @@
 		(uuid "7e275413-ad85-4b06-87cb-baea88e6c741")
 	)
 	(junction
-		(at 378.46 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7e766716-ed11-4dd7-a7de-01d0ab6e2a6d")
-	)
-	(junction
 		(at 118.11 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1819,10 +1813,22 @@
 		(uuid "9a633586-a063-4b9a-b946-dbab8aa89d96")
 	)
 	(junction
+		(at 378.46 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9dfc3638-479a-46f0-a274-382a2d02ef77")
+	)
+	(junction
+		(at 379.73 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a5f21865-1415-448b-bd43-981a4513faa5")
+	)
+	(junction
 		(at 378.46 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a40f03b2-575d-48fd-954d-3fc439754c26")
+		(uuid "a786a67d-5576-4915-a0c5-0001d6714d49")
 	)
 	(junction
 		(at 39.37 35.56)
@@ -1859,12 +1865,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b4c354bd-7b78-4335-bdf6-91416eaa5c2a")
-	)
-	(junction
-		(at 378.46 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b97d6a2b-dc51-47ed-85e0-031f6af86d32")
 	)
 	(junction
 		(at 184.15 36.83)
@@ -2416,6 +2416,16 @@
 	)
 	(wire
 		(pts
+			(xy 382.27 58.42) (xy 378.46 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d8f7ad4-36f6-4f69-a7e9-d86d2d6abf7b")
+	)
+	(wire
+		(pts
 			(xy 59.69 171.45) (xy 63.5 171.45)
 		)
 		(stroke
@@ -2596,7 +2606,7 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 72.39) (xy 378.46 81.28)
+			(xy 382.27 72.39) (xy 382.27 81.28)
 		)
 		(stroke
 			(width 0)
@@ -2606,7 +2616,7 @@
 	)
 	(wire
 		(pts
-			(xy 372.11 68.58) (xy 378.46 68.58)
+			(xy 372.11 68.58) (xy 379.73 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2733,6 +2743,16 @@
 			(type default)
 		)
 		(uuid "43fb961a-9d3c-4801-8968-5fa0fea5284f")
+	)
+	(wire
+		(pts
+			(xy 382.27 69.85) (xy 379.73 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "448f1f12-0ecf-4cb8-86a9-8ab005dd6e99")
 	)
 	(wire
 		(pts
@@ -3076,7 +3096,7 @@
 	)
 	(wire
 		(pts
-			(xy 372.11 71.12) (xy 378.46 71.12)
+			(xy 372.11 71.12) (xy 379.73 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3106,7 +3126,7 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 68.58) (xy 378.46 69.85)
+			(xy 379.73 68.58) (xy 379.73 69.85)
 		)
 		(stroke
 			(width 0)
@@ -3306,7 +3326,7 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 71.12) (xy 378.46 69.85)
+			(xy 379.73 71.12) (xy 379.73 69.85)
 		)
 		(stroke
 			(width 0)
@@ -3373,6 +3393,16 @@
 			(type default)
 		)
 		(uuid "92df3dfc-de06-46fd-a36f-1ecfca33df48")
+	)
+	(wire
+		(pts
+			(xy 382.27 81.28) (xy 378.46 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94c9b654-fb8c-4d2a-954f-83ae87e073a6")
 	)
 	(wire
 		(pts
@@ -4386,7 +4416,7 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 58.42) (xy 378.46 67.31)
+			(xy 382.27 58.42) (xy 382.27 67.31)
 		)
 		(stroke
 			(width 0)
@@ -4473,6 +4503,126 @@
 			(type default)
 		)
 		(uuid "ff1f5ed4-1048-4d6d-a2e2-5d3a4e2e307f")
+	)
+	(label "MD1_B"
+		(at 115.57 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0381b2f6-fec1-4d7e-a50e-775d0d3c8f28")
+	)
+	(label "MD4_B"
+		(at 116.84 199.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22e602cc-a2b0-49af-85f6-c397efe0214d")
+	)
+	(label "MD2_B"
+		(at 240.03 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "234e5d44-ed1f-4853-9ee4-aae7151de53d")
+	)
+	(label "MD4_A"
+		(at 116.84 186.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2ecc45a2-e5c0-45ad-812f-fce69ead4e94")
+	)
+	(label "MD3_C"
+		(at 374.65 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "398ef685-676f-4eb4-b957-56b95e189c48")
+	)
+	(label "MD2_C"
+		(at 241.3 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "72f8bfc1-a04a-4af6-b212-7ce36913a3b0")
+	)
+	(label "MD2_A"
+		(at 240.03 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "82e2ed51-5320-4a9e-9a55-bbc9a1b7eada")
+	)
+	(label "MD3_A"
+		(at 373.38 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ab5c96b3-98d1-48b9-884b-dd6b44effa65")
+	)
+	(label "MD3_B"
+		(at 373.38 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bcbecfbe-0d00-43a4-8012-a7106cfdd152")
+	)
+	(label "MD4_C"
+		(at 118.11 212.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "df5394e1-1cf8-4c1c-aa2f-f57c43e42ec7")
+	)
+	(label "MD1_C"
+		(at 116.84 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e71fd728-b3e4-47f0-8b6e-e1562b6ca669")
+	)
+	(label "MD1_A"
+		(at 115.57 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ebe65386-166f-4338-a4d1-66418e6c97c9")
 	)
 	(hierarchical_label "DIR3"
 		(shape input)
@@ -9403,7 +9553,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 383.54 69.85 0)
+		(at 387.35 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9414,7 +9564,7 @@
 		(fields_autoplaced yes)
 		(uuid "f00bca77-5b9e-475b-8f86-f7a263ac9a15")
 		(property "Reference" "J8"
-			(at 386.08 68.5799 0)
+			(at 389.89 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9425,7 +9575,7 @@
 			)
 		)
 		(property "Value" "1.25mm"
-			(at 386.08 71.1199 0)
+			(at 389.89 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9436,7 +9586,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53048-0310_1x03_P1.25mm_Horizontal"
-			(at 383.54 69.85 0)
+			(at 387.35 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9447,7 +9597,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 383.54 69.85 0)
+			(at 387.35 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9458,7 +9608,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 383.54 69.85 0)
+			(at 387.35 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

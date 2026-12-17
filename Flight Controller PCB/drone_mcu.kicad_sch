@@ -3975,12 +3975,6 @@
 		(uuid "12dbb124-88de-4d6b-8f72-f8a36725bd53")
 	)
 	(junction
-		(at 55.88 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2319f675-a899-447a-89b1-be29502aef60")
-	)
-	(junction
 		(at 31.75 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4033,12 +4027,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60c504a5-0c11-4718-8668-9fed68dabbfc")
-	)
-	(junction
-		(at 55.88 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6d7963ad-caf5-4e32-a142-a572062e25ba")
 	)
 	(junction
 		(at 213.36 34.29)
@@ -4250,7 +4238,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 77.47) (xy 55.88 78.74)
+			(xy 55.88 74.93) (xy 55.88 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4360,16 +4348,6 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 78.74) (xy 44.45 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21293073-1f88-4440-9a0e-f9f5ca19ae79")
-	)
-	(wire
-		(pts
 			(xy 31.75 104.14) (xy 31.75 105.41)
 		)
 		(stroke
@@ -4447,16 +4425,6 @@
 			(type default)
 		)
 		(uuid "2f331ae3-cd3c-4fc8-a7c2-1504d0d6c059")
-	)
-	(wire
-		(pts
-			(xy 55.88 74.93) (xy 55.88 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30c5c294-26aa-4b62-9421-bd408a4bce6c")
 	)
 	(wire
 		(pts
@@ -4730,7 +4698,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 86.36) (xy 55.88 87.63)
+			(xy 55.88 86.36) (xy 55.88 90.17)
 		)
 		(stroke
 			(width 0)
@@ -5070,16 +5038,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 87.63) (xy 55.88 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8948d35-2714-435a-a871-d151aa70465c")
-	)
-	(wire
-		(pts
 			(xy 83.82 158.75) (xy 83.82 152.4)
 		)
 		(stroke
@@ -5097,16 +5055,6 @@
 			(type default)
 		)
 		(uuid "aa0e188d-cd74-4d97-bd10-a545dcc06798")
-	)
-	(wire
-		(pts
-			(xy 44.45 86.36) (xy 44.45 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aafddc30-7fc1-4d2f-8002-375a40397de5")
 	)
 	(wire
 		(pts
@@ -5287,16 +5235,6 @@
 			(type default)
 		)
 		(uuid "c304e046-50ea-4abc-ad85-1131d8ea7030")
-	)
-	(wire
-		(pts
-			(xy 44.45 77.47) (xy 55.88 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5d6558e-cc20-4efd-afdd-a61ebb77e26b")
 	)
 	(wire
 		(pts
@@ -5540,16 +5478,6 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 87.63) (xy 55.88 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f63bbd21-d04e-4599-a4f3-5a88d02a3cb9")
-	)
-	(wire
-		(pts
 			(xy 233.68 68.58) (xy 266.7 68.58)
 		)
 		(stroke
@@ -5617,6 +5545,55 @@
 			(type default)
 		)
 		(uuid "ffbb279d-3194-4ca2-a73e-9fbec6dc02e4")
+	)
+	(image
+		(at -81.28 118.11)
+		(uuid "9ae744ea-c26e-4403-ae37-872c4501fbde")
+		(data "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"
+			"gg=="
+		)
 	)
 	(label "LSE_PC14"
 		(at 186.69 104.14 0)
@@ -8840,7 +8817,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Horizontal"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical_SMD_Pin1Left"
 			(at 33.02 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -10892,88 +10869,6 @@
 			(project "Drone Board"
 				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/8be55338-8553-4645-bbc6-3c82c168951e"
 					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 44.45 82.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e4a6cdac-3902-46a0-9bcb-e120dad216db")
-		(property "Reference" "C17"
-			(at 48.26 81.2799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1uF"
-			(at 48.26 83.8199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 45.4152 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 44.45 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "270f7ef1-4b4f-4763-9240-48ac0d5bc650")
-		)
-		(pin "2"
-			(uuid "96133a05-daa3-4422-b995-2fb8f244e3df")
-		)
-		(instances
-			(project "Drone Board"
-				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/8be55338-8553-4645-bbc6-3c82c168951e"
-					(reference "C17")
 					(unit 1)
 				)
 			)
