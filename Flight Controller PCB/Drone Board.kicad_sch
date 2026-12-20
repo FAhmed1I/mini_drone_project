@@ -96,7 +96,7 @@
 			(type default)
 			(color 0 0 0 1)
 		)
-		(uuid "457de5ec-f1a5-464f-8174-723e336cd440")
+		(uuid "39d0d993-3485-4e52-8d13-32e14b82684b")
 	)
 	(wire
 		(pts
@@ -130,6 +130,17 @@
 			(color 0 0 0 1)
 		)
 		(uuid "496fc6a6-1cc6-4474-8974-62606c5cfa2c")
+	)
+	(wire
+		(pts
+			(xy 67.31 48.26) (xy 107.95 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "4a6e01f8-c292-4eb1-88ec-1af664230be0")
 	)
 	(wire
 		(pts
@@ -210,6 +221,17 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 50.8) (xy 107.95 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "6d99682b-ef31-4205-b676-c7e0e60b3d8a")
+	)
+	(wire
+		(pts
 			(xy 67.31 88.9) (xy 107.95 88.9)
 		)
 		(stroke
@@ -273,6 +295,17 @@
 			(color 0 0 0 1)
 		)
 		(uuid "98f1f31a-43c2-4afb-99f0-bb40ecd09421")
+	)
+	(wire
+		(pts
+			(xy 67.31 53.34) (xy 107.95 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "9ce9bae5-698e-4172-a5aa-9e1f28bbaa64")
 	)
 	(wire
 		(pts
@@ -390,7 +423,7 @@
 			(color 75 154 255 0.4)
 		)
 		(uuid "4d9144b4-a44c-4af5-85d6-3091f1a8ea9c")
-		(property "Sheetname" "Intake Headers (page 2)"
+		(property "Sheetname" "Intake Headers"
 			(at 35.56 34.8484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -436,6 +469,36 @@
 		(pin "USB_D-" output
 			(at 67.31 43.18 0)
 			(uuid "2e570d21-913d-4df6-8035-618a2c60032b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RC_UART_RX" output
+			(at 67.31 53.34 0)
+			(uuid "ac66ec1b-d062-47cf-b5c4-68da0492304a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAMERA_RX" input
+			(at 67.31 50.8 0)
+			(uuid "bcfe7816-07e2-4e2f-8c71-eca7aa191918")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAMERA_TX" output
+			(at 67.31 48.26 0)
+			(uuid "a93d76b3-df66-4d23-8675-644c8fa41fc9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -794,6 +857,36 @@
 		(pin "USB_D-" output
 			(at 107.95 43.18 180)
 			(uuid "727850fd-71b5-49d5-9c23-bc463ccbaf04")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RC_UART_RX" output
+			(at 107.95 53.34 180)
+			(uuid "331f2e2b-9ab3-4823-8501-8b5555f05ca4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAMERA_TX" output
+			(at 107.95 48.26 180)
+			(uuid "a92f1a36-7af8-4a5e-b28a-b2935074f3b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAMERA_RX" input
+			(at 107.95 50.8 180)
+			(uuid "33af25d3-da85-4749-aa3f-1ec601306091")
 			(effects
 				(font
 					(size 1.27 1.27)
