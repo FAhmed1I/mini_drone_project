@@ -2603,6 +2603,12 @@
 		(color 0 0 0 0)
 		(uuid "cc74b611-96d0-443e-af1b-b688dc8db9a4")
 	)
+	(junction
+		(at 193.04 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df572668-5a40-4711-840c-3dc2c4fc9089")
+	)
 	(wire
 		(pts
 			(xy 58.42 53.34) (xy 87.63 53.34)
@@ -2615,16 +2621,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 68.58) (xy 204.47 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "053c01c2-559c-424a-a5e3-20220265f3a6")
-	)
-	(wire
-		(pts
 			(xy 58.42 73.66) (xy 67.31 73.66)
 		)
 		(stroke
@@ -2632,6 +2628,16 @@
 			(type default)
 		)
 		(uuid "0d63088c-dd6a-4f96-b24e-494faf679905")
+	)
+	(wire
+		(pts
+			(xy 193.04 73.66) (xy 207.01 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29d66acf-71b9-4aa0-b9e8-9d3e7ffe1fac")
 	)
 	(wire
 		(pts
@@ -2705,16 +2711,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 69.85) (xy 190.5 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d4e7915-ea26-41c0-afe1-7e5af959ae8c")
-	)
-	(wire
-		(pts
 			(xy 58.42 58.42) (xy 78.74 58.42)
 		)
 		(stroke
@@ -2735,7 +2731,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 69.85) (xy 198.12 69.85)
+			(xy 204.47 81.28) (xy 204.47 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2752,6 +2748,16 @@
 			(type default)
 		)
 		(uuid "72e692fb-5ddb-4f2e-8446-45836e42fa72")
+	)
+	(wire
+		(pts
+			(xy 193.04 63.5) (xy 193.04 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75eb1b59-2f59-460b-ba01-b71a173e0d45")
 	)
 	(wire
 		(pts
@@ -2815,16 +2821,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 68.58) (xy 203.2 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96543b1a-980e-4cda-9520-3b5c9ee7184a")
-	)
-	(wire
-		(pts
 			(xy 245.11 68.58) (xy 248.92 68.58)
 		)
 		(stroke
@@ -2885,7 +2881,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 69.85) (xy 198.12 72.39)
+			(xy 204.47 76.2) (xy 207.01 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2922,16 +2918,6 @@
 			(type default)
 		)
 		(uuid "ca7366c3-5b74-4e10-87ae-8291a366c158")
-	)
-	(wire
-		(pts
-			(xy 200.66 69.85) (xy 200.66 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d683764e-912e-4bc5-b413-2c1c367abf34")
 	)
 	(wire
 		(pts
@@ -3099,12 +3085,12 @@
 	)
 	(hierarchical_label "RC_UART_RX"
 		(shape output)
-		(at 204.47 68.58 0)
+		(at 207.01 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "bacd2344-c16f-47d0-ba23-8039e7d77e22")
 	)
@@ -3358,7 +3344,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 200.66 77.47 270)
+		(at 212.09 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3368,7 +3354,7 @@
 		(dnp no)
 		(uuid "17a0c979-9cd8-49b0-a6cb-bf7a2f8295a1")
 		(property "Reference" "J9"
-			(at 196.088 80.264 90)
+			(at 204.47 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3379,7 +3365,7 @@
 			)
 		)
 		(property "Value" "2.54mm 1x03"
-			(at 196.088 82.804 90)
+			(at 201.422 67.564 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3389,8 +3375,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 200.66 77.47 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical_SMD_Pin1Right"
+			(at 212.09 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3401,7 +3387,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 77.47 0)
+			(at 212.09 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3412,7 +3398,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 200.66 77.47 0)
+			(at 212.09 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3919,6 +3905,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:Earth")
+		(at 193.04 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5244cfbf-2db1-4767-8959-8bf821295ef0")
+		(property "Reference" "#PWR0109"
+			(at 193.04 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 193.04 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 193.04 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22bbff77-6d57-45a0-ab48-8a72f892c494")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/4d9144b4-a44c-4af5-85d6-3091f1a8ea9c"
+					(reference "#PWR0109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 104.14 52.07 0)
 		(unit 1)
@@ -3998,7 +4062,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 200.66 69.85 0)
+		(at 193.04 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4009,7 +4073,7 @@
 		(fields_autoplaced yes)
 		(uuid "5d635a1b-e8af-4be3-ae6d-e50887e5c61d")
 		(property "Reference" "#PWR096"
-			(at 200.66 73.66 0)
+			(at 193.04 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4020,17 +4084,18 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 200.66 64.77 0)
+			(at 195.58 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 69.85 0)
+			(at 193.04 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4041,7 +4106,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 69.85 0)
+			(at 193.04 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4052,7 +4117,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 200.66 69.85 0)
+			(at 193.04 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4418,7 +4483,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7025"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV"
 			(at 46.99 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4506,8 +4571,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:Earth")
-		(at 190.5 72.39 0)
+		(lib_id "Device:C")
+		(at 193.04 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4516,30 +4581,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b76500f0-da90-4a58-ab46-05564b238fcd")
-		(property "Reference" "#PWR097"
-			(at 190.5 78.74 0)
-			(hide yes)
+		(uuid "b449421c-bd6c-4326-9f8d-fd87465e1460")
+		(property "Reference" "C59"
+			(at 196.85 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 190.5 77.47 0)
+		(property "Value" "100nF"
+			(at 196.85 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 190.5 72.39 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 194.0052 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4550,7 +4616,88 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 72.39 0)
+			(at 193.04 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 193.04 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b4ea6a10-8300-48f2-92a7-ee741c424319")
+		)
+		(pin "2"
+			(uuid "bd4c9f84-b3c4-424b-b2f9-2a0382782c7a")
+		)
+		(instances
+			(project "Drone Board"
+				(path "/11d338fc-6b4d-4a31-a103-caeefef24b64/4d9144b4-a44c-4af5-85d6-3091f1a8ea9c"
+					(reference "C59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 204.47 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b76500f0-da90-4a58-ab46-05564b238fcd")
+		(property "Reference" "#PWR097"
+			(at 204.47 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 202.692 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.47 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4561,7 +4708,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 190.5 72.39 0)
+			(at 204.47 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
